@@ -1,0 +1,54 @@
+{
+  "tracking": {
+    "fbPixelIds": [
+      "1234567890"
+    ],
+    "ga4": "G-TEST123",
+    "gtm": "",
+    "tiktok": "",
+    "currency": "BDT",
+    "events": {
+      "ViewContent": true,
+      "AddToCart": true,
+      "InitiateCheckout": true,
+      "Purchase": true,
+      "Search": true
+    }
+  },
+  "seo": {
+    "siteName": "Velora BD",
+    "siteUrl": "https://YOUR-USERNAME.github.io/YOUR-REPO",
+    "defaultTitle": "Velora — Premium Shirts",
+    "defaultDescription": "Best shirts in Bangladesh",
+    "defaultOgImage": "assets/img/og.png",
+    "twitterHandle": "",
+    "robots": "User-agent: *\nAllow: /",
+    "pages": {
+      "index": {
+        "title": "Velora — Men's Shirts | Premium Oxford, Formal & Casual",
+        "description": "Shop premium men's shirts. Soft oxford, sharp formal, breathable linen. Free delivery over ৳3,000. Cash on delivery."
+      },
+      "shop": {
+        "title": "Shop All Men's Shirts | Velora",
+        "description": "Browse all men’s shirts — formal, casual, oxford, linen, denim and printed. Filter by size and price."
+      },
+      "about": {
+        "title": "About Velora",
+        "description": "Our story — well-made shirts for everyday wear."
+      }
+    },
+    "redirects": [
+      {
+        "from": "/shirts",
+        "to": "/shop.html",
+        "type": "301"
+      },
+      {
+        "from": "/formal",
+        "to": "/collection-formal.html",
+        "type": "301"
+      }
+    ]
+  },
+  "updatedAt": "2026-12-02T16:51:31.200Z"
+}
